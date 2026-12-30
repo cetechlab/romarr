@@ -9,7 +9,7 @@ COPY web/frontend/ ./
 RUN npm run build
 
 # ── go build ──────────────────────────────────────────────────────────────────
-FROM golang:1.25-alpine AS builder
+FROM golang:1.27-alpine AS builder
 
 ARG VERSION=1.0.0
 
