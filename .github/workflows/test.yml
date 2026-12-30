@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
-        with: {go-version: '1.25.x', cache: false, check-latest: true}
+        with: {go-version: '1.27.x', cache: false, check-latest: true}
       - name: gofmt
         run: |
           unformatted=$(gofmt -l .)
@@ -110,7 +110,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
-        with: {go-version: '1.25.x', cache: false, check-latest: true}
+        with: {go-version: '1.27.x', cache: false, check-latest: true}
       # Build the real React UI so the binary embeds it (the e2e journey drives
       # the actual SPA). The other jobs compile against the web/dist/.gitkeep
       # placeholder and need no Node.
